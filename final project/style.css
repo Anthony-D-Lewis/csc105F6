@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #111;
+  color: #e6e6e6;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 1.5rem 5%;
+  background-color: #080808;
+  color: #f2f2f2;
+  border-bottom: 1px solid #444;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  display: inline-block;
+  margin-right: 1rem;
+  padding: 0.4rem 0;
+  color: #e6e6e6;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #fff;
+  text-decoration-thickness: 2px;
+}
+
+a:focus,
+button:focus {
+  outline: 3px solid #aaa;
+  outline-offset: 2px;
+}
+
+main {
+  width: 90%;
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  background-color: #191919;
+}
+
+section {
+  padding: 1rem 0;
+  border-bottom: 1px solid #444;
+}
+
+section:last-child {
+  border-bottom: 0;
+}
+
+h2 {
+  color: #ddd;
+}
+
+article {
+  margin: 1.5rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #444;
+}
+
+article:last-child {
+  border-bottom: 0;
+}
+
+article h3 {
+  margin-bottom: 0.4rem;
+}
+
+article p,
+article li,
+section > p,
+section > ul {
+  color: #c7c7c7;
+}
+
+a {
+  color: #ccc;
+}
+
+a:hover {
+  color: #fff;
+}
+
+.source-links {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.option-heading {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.option-heading img {
+  width: 150px;
+  height: 110px;
+  padding: 0.4rem;
+  object-fit: contain;
+  background-color: #eee;
+  border: 1px solid #555;
+}
+
+.option-heading h3 {
+  margin-bottom: 0.4rem;
+}
+
+.note {
+  padding: 0.75rem;
+  border-left: 3px solid #888;
+  background-color: #222;
+}
+
+button {
+  padding: 0.6rem 0.9rem;
+  border: 0;
+  background-color: #444;
+  color: #f2f2f2;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5a5a5a;
+}
+
+footer {
+  padding: 1rem 5%;
+  background-color: #080808;
+  color: #c7c7c7;
+  border-top: 1px solid #444;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    margin-right: 0.5rem;
+  }
+
+  main {
+    width: 95%;
+    padding: 0 0.75rem;
+  }
+
+  .option-heading {
+    align-items: flex-start;
+  }
+
+  .option-heading img {
+    width: 110px;
+    height: 90px;
+  }
+
+  .option-heading h3 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
